@@ -1,5 +1,13 @@
 # BlackBox Governance
 
+## First test · Windows x64 · English
+
+**[Download BlackBox Governance 2.1.0 (ZIP, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance.zip)** · [Browse the test folder](./test/) · [Test report](./test/BlackBox%20Governance/docs/BlackBox-Governance-Test-Report-EN.pdf)
+
+Extract the ZIP, open **BlackBox Governance** and read **START-HERE.txt**. This unsigned pilot installer was tested on Windows 10 Pro 22H2. Independent Windows 11 validation is pending. Use the license provided privately by VoigtCore.
+
+ZIP SHA-256 `1856A1CE0E3A011E831D73E0A858CCBDFF94087CDECC33FD3CEE615E9F6A19B2`
+
 **Revisão:** 7 de novembro de 2026
 
 **Checkout identificado:** 2.1.0
@@ -47,4 +55,4 @@ Não use esta versão para avaliação automática de produtividade, comprovaç�
 
 ## Escopo deste repositório
 
-Este repositório publica documentação aprovada do produto. Não distribui o executável nem código proprietário. O estágio, as lacunas de cobertura e as condições de lançamento acima continuam válidos.
+Este repositório reúne a documentação do produto e o instalador do primeiro teste assistido na pasta `test`. O pacote inclui o motor local e componentes JavaScript legíveis. As chaves são entregues em canal privado. O estágio, as lacunas de cobertura e as condições de lançamento acima continuam válidos.

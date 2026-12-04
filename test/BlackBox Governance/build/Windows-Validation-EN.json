@@ -1,0 +1,123 @@
+{
+  "product": "BlackBox Governance",
+  "publisher": "VoigtCore",
+  "version": "2.1.0",
+  "platform": "Windows x64",
+  "status": "PASSED_WITHIN_TEST_SCOPE",
+  "installer": "VCoreBlackBox2.1.0-en-20261203-windows-x64.exe",
+  "installerSha256": "E0CEB0041580291ABD5047CE94A2E6DD622EE94312B50767909C0046A5AD25F9",
+  "installerBytes": 55964159,
+  "signature": "UNSIGNED_TEST_CANDIDATE",
+  "testedAt": "2026-12-03T09:55:27.2564031Z",
+  "host": {
+    "operatingSystem": "Microsoft Windows 10 Pro",
+    "version": "10.0.19045.0",
+    "profile": "Isolated application, profile and data folders on one workstation"
+  },
+  "applicationSuite": {
+    "tests": 1623,
+    "pass": 1623,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "installerRevision": "Retained the original bootstrap and application payload. The revised setup script retries temporary folder locks and handles rollback independently of staging cleanup.",
+  "postRevisionLifecycleTests": {
+    "tests": 8,
+    "pass": 8,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "extraction": {
+    "installerSha256": "E0CEB0041580291ABD5047CE94A2E6DD622EE94312B50767909C0046A5AD25F9",
+    "payloadSha256": "8BFB9D6B40BA2BB0EA3553CAB814B8B969A5029FC2DF1F82E019351C3A8FB567",
+    "archiveIntegrity": "PASSED",
+    "files": 4082,
+    "catalogTables": 76,
+    "catalogRows": 0,
+    "sqliteQuickCheck": "ok",
+    "foreignKeyViolations": 0,
+    "unexpectedFiles": [],
+    "nativeBindings": {
+      "node-active-win.node": "4558D28161114D07C42DE635007D38A4300FC4C6811C28B5436DB5E8B2230A95",
+      "better_sqlite3.node": "C4B95A94A963258A9EF41B12FD3BB86F0B08A2AC5C5B499FE94DE57A5443682D",
+      "uiohook-napi.node": "EE68F046628D2E4406D8AA85C6489AD06578B64A0E19ED64822BD22E7C473B85"
+    }
+  },
+  "contentReview": {
+    "reviewedFirstPartyTextFiles": 677,
+    "unexpectedIncludedDocuments": [],
+    "unexpectedWorkstationOrPrivateKeyMarkers": []
+  },
+  "installation": {
+    "installerExists": true,
+    "installedRuntime": true,
+    "installedUi": true,
+    "databaseName": true,
+    "databasePreservedOnUpdate": true,
+    "encryptedCatalogBeforeAndAfterUpdate": true,
+    "commercePreservedOnUpdate": true,
+    "featureChoicePreservedOnUpdate": true,
+    "nativeWindowsReceiver": true,
+    "iconPng": true,
+    "iconIco": true,
+    "desktopShortcut": true,
+    "startMenuShortcut": true,
+    "stopShortcut": true,
+    "recoveryShortcut": true,
+    "telegramShortcut": true,
+    "uninstallShortcut": true,
+    "startupShortcut": true,
+    "shortcutUsesOfficialIcon": true,
+    "installedLauncher": "PASSED",
+    "reopenReusesSupervisor": "PASSED",
+    "endpointChoicePreservedOnUpdate": "PASSED",
+    "runtime": "PASSED",
+    "uninstallRemovedApplication": true,
+    "uninstallPreservedMemory": true,
+    "uninstallPreservedCommerce": true
+  },
+  "readOnlyChecks": [
+    {
+      "route": "trace/status",
+      "status": 200
+    },
+    {
+      "route": "tool-identity/status",
+      "status": 200
+    },
+    {
+      "route": "activity-day?day=2026-12-03",
+      "status": 200
+    },
+    {
+      "route": "telegram/cadence",
+      "status": 200
+    },
+    {
+      "route": "license",
+      "status": 200
+    }
+  ],
+  "installedInterface": {
+    "licenseGet": 200,
+    "language": "en-US",
+    "firstLaunch": "Activate BlackBox Governance",
+    "browser": "158.0.8127.89",
+    "mode": "Clean browser, local read-only GET requests. Activation and external requests blocked."
+  },
+  "extractedInterface": {
+    "case": "Local compiled UI with an offline unprovisioned response",
+    "newProfileLanguage": "en-US",
+    "existingPreferenceRetained": "pt-BR",
+    "licensePanel": "My license / Activate on this machine"
+  },
+  "qualificationPending": [
+    "Independent Windows 10 and Windows 11 workstation checks",
+    "Publisher signing",
+    "Commercial activation and capture on each authorized target station"
+  ]
+}

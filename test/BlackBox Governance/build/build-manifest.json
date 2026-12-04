@@ -1,0 +1,26 @@
+{
+  "product": "VCore BlackBox",
+  "version": "2.1.0",
+  "platform": "windows-x64",
+  "minimumOperatingSystem": "Windows 10 22H2 x64",
+  "qualificationTargets": [
+    "Windows 10 22H2 x64",
+    "Windows 11 x64"
+  ],
+  "independentHostValidation": "REQUIRED",
+  "file": "VCoreBlackBox2.1.0-en-20261203-windows-x64.exe",
+  "size": 55964159,
+  "sha256": "E0CEB0041580291ABD5047CE94A2E6DD622EE94312B50767909C0046A5AD25F9",
+  "signature": "UNSIGNED_TEST_CANDIDATE",
+  "candidateId": "en-20261203",
+  "testSuite": "FULL_PASS",
+  "builtAt": "2026-12-03T09:50:05.7670031Z",
+  "wrapperRevision": {
+    "updatedAt": "2026-12-03T09:52:48.657165+00:00",
+    "change": "Bounded retry for transient Windows folder locks, independent rollback on cleanup failure. Original bootstrap and verified application payload retained.",
+    "previousInstallerSha256": "C8BF44823F2E9B2AEF09F2BDC842E887ADDFDED43A4DF05D4237651CA5395456",
+    "payloadSha256": "8BFB9D6B40BA2BB0EA3553CAB814B8B969A5029FC2DF1F82E019351C3A8FB567",
+    "bootstrapSha256": "9DD046C8BE217CDDEEB4CC6FC3E8BA1837501F905640D1DFF6FFFBA2D8798885",
+    "installScriptSha256": "CA3984BBF723A6105125D5E1551DF9F6E6EE32213539476FED36DE6CB826D8AD"
+  }
+}

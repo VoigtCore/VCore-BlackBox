@@ -8,19 +8,16 @@
     "Windows 11 x64"
   ],
   "independentHostValidation": "REQUIRED",
-  "file": "VCoreBlackBox2.1.0-en-20261203-windows-x64.exe",
-  "size": 55964159,
-  "sha256": "E0CEB0041580291ABD5047CE94A2E6DD622EE94312B50767909C0046A5AD25F9",
   "signature": "UNSIGNED_TEST_CANDIDATE",
-  "candidateId": "en-20261203",
-  "testSuite": "FULL_PASS",
-  "builtAt": "2026-12-03T09:50:05.7670031Z",
-  "wrapperRevision": {
-    "updatedAt": "2026-12-03T09:52:48.657165+00:00",
-    "change": "Bounded retry for transient Windows folder locks, independent rollback on cleanup failure. Original bootstrap and verified application payload retained.",
-    "previousInstallerSha256": "C8BF44823F2E9B2AEF09F2BDC842E887ADDFDED43A4DF05D4237651CA5395456",
-    "payloadSha256": "8BFB9D6B40BA2BB0EA3553CAB814B8B969A5029FC2DF1F82E019351C3A8FB567",
-    "bootstrapSha256": "9DD046C8BE217CDDEEB4CC6FC3E8BA1837501F905640D1DFF6FFFBA2D8798885",
-    "installScriptSha256": "CA3984BBF723A6105125D5E1551DF9F6E6EE32213539476FED36DE6CB826D8AD"
-  }
+  "file": "VCoreBlackBox2.1.0-en-20261204-windows-x64.exe",
+  "size": 56003218,
+  "sha256": "62F44A4B82FC20B04E77F3611776E64F832E7F3E5FB99177BC86B043B2D2C69A",
+  "candidateId": "en-20261204",
+  "builtAt": "2026-12-04T16:25:55.704892+00:00",
+  "payloadSha256": "8BFB9D6B40BA2BB0EA3553CAB814B8B969A5029FC2DF1F82E019351C3A8FB567",
+  "bootstrapSha256": "B264B758DC06A46A3C7A0ADBA51A40BD48AF548A286C60EB211F3D7ACB87A0F5",
+  "installScriptSha256": "39FCEA2F89CF647177DF5FEB046A05F91FD763377EA5F8619A5F9ED8164E35FC",
+  "parentInstallerSha256": "E0CEB0041580291ABD5047CE94A2E6DD622EE94312B50767909C0046A5AD25F9",
+  "payloadVerification": "Byte-for-byte equality with the previously tested application archive. Original application suite: 1623 passed.",
+  "wrapperRevision": "English setup progress, first-use guidance, distinct setup and startup diagnostics, verified local browser address."
 }

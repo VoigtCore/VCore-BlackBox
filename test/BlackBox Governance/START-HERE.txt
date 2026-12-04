@@ -1,41 +1,50 @@
-VOIGTCORE  |  BLACKBOX GOVERNANCE 2.1.0
-Windows x64  /  English pilot build  /  03 December 2026
+VOIGTCORE  /  BLACKBOX GOVERNANCE
+Windows x64 pilot  |  Installation and activation
 
-Audience
-This folder is for the designated Windows evaluation team. The installer
-includes the local engine and its runtime JavaScript. Use the separate
-frontend preview for an external presentation that excludes the engine.
+Minimum: Windows 10 22H2 x64. Windows 11 x64 is a pilot target.
+Use the intended Windows account. Before updating an existing installation,
+verify your recovery point. See the Operator Guide in docs.
 
-Before installation
-1. Extract the complete test folder. Open docs and read the Operator Guide.
-2. From PowerShell inside build, run
-   Get-FileHash -Algorithm SHA256 -LiteralPath (Get-Item *.exe).FullName
-3. Match all 64 characters against the Test Report and build-manifest.json.
-   Verify the reference hash with the release owner before running the file.
-   The pilot installer is unsigned. Follow your IT team's approval process.
-4. Choose a dedicated Windows x64 workstation. Preserve any existing
-   installation's user profile and verify its recovery point before updating.
+1  Download and extract
+Wait for the download to finish. Right-click the ZIP and choose Extract All.
+Open the extracted folder containing build and docs. If the download stopped
+or extraction failed, download a fresh copy from the official link.
 
-First use
-Run the verified EXE in build under the intended Windows user. Open the
-VCore BlackBox shortcut. A clean browser profile opens in English.
-Existing profiles retain their saved language preference.
+2  Check the installer
+If Windows or your browser blocks or quarantines the file, stop and contact
+IT. This pilot installer is unsigned. Obtain IT approval before running it.
+Keep security controls enabled.
 
-Choose "I have a license", enter the key assigned privately to this station
-and choose "Activate on this machine". Use the direct key option instead of
-starting the public trial. Control requires HTTPS access to
-control.voigtcore.com.br. Each partner key binds to one eligible station.
-Its 720-hour period begins when Control first accepts that key.
+Open PowerShell in the extracted build folder and run:
 
-Record the expiry and reopen the application on the same Windows profile.
-If the response is interrupted, retry the same key on the same station.
-Keep keys and production records out of support screenshots and this folder.
+Get-FileHash -Algorithm SHA256 -LiteralPath (Get-Item *.exe).FullName
 
-Reading order
-Operator Guide         Installation, activation and a first investigation
-Test Report            Artifact digest, results, scope and outstanding checks
-Engineering Reference  System design, evidence limits, recovery and scale
-December Launch Plan   Pilot milestones, acceptance criteria and decision log
+Compare all 64 characters with the EXE hash supplied by VoigtCore.
+The ZIP hash is different. Stop if the EXE is missing or the hash differs.
 
-SHA256SUMS.txt lists every other file in this folder. A digest detects a
-changed file. Publisher verification remains a separate release step.
+3  Install and open
+Double-click the verified EXE once. Setup checks the local service and opens
+your browser. If setup fails, record the last step and error. Keep your data.
+
+The address http://127.0.0.1 followed by a port points to this computer.
+If the browser stays closed or cannot connect, use the VCore BlackBox
+desktop shortcut. The port can change, so avoid old bookmarks.
+
+4  Activate
+Choose "I have a license" and enter your private key. Skip the trial.
+Select "Activate on this machine". Activation needs HTTPS
+access to control.voigtcore.com.br.
+
+Each partner key covers one computer for 30 days (720 hours) from its first
+acceptance by the service. If interrupted, retry with the same key, computer
+and Windows account. Check the expiry date and reopen from the shortcut.
+
+5  Get help
+Send VoigtCore the step, Windows version (run winver), installer filename,
+time with time zone and exact error with private details removed. Never send
+keys, license screenshots, full logs, databases or customer records.
+
+If support requests an excerpt, redact it first. Default log locations:
+
+Setup    %LOCALAPPDATA%\VoigtCore\BlackBox\install.log
+Startup  %LOCALAPPDATA%\Programs\VCoreBlackBox\runtime\launcher.log

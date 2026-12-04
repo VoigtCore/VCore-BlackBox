@@ -1,12 +1,21 @@
 # BlackBox Governance
 
-## First test · Windows x64 · English
+## BlackBox Governance 2.1.0 · Windows x64 pilot · 4 December 2026
 
-**[Download BlackBox Governance 2.1.0 (ZIP, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance.zip)** · [Browse the test folder](./test/) · [Test report](./test/BlackBox%20Governance/docs/BlackBox-Governance-Test-Report-EN.pdf)
+[Download the English walkthrough (MP4, 2 min 47 s)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox-Governance-Walkthrough-EN.mp4) to explore a sample investigation before installing the software.
 
-Extract the ZIP, open **BlackBox Governance** and read **START-HERE.txt**. This unsigned pilot installer was tested on Windows 10 Pro 22H2. Independent Windows 11 validation is pending. Use the license provided privately by VoigtCore.
+**[Download the complete Windows package (ZIP, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance.zip)**
 
-ZIP SHA-256 `1856A1CE0E3A011E831D73E0A858CCBDFF94087CDECC33FD3CEE615E9F6A19B2`
+Choose **Extract All**, open **BlackBox Governance**, then read [START-HERE.txt](./test/BlackBox%20Governance/START-HERE.txt). The ZIP includes the installer, four English guides and reports, and file checksums. The December 4 installer adds progress messages, first-launch checks and troubleshooting guidance in English.
+
+[Standalone installer (EXE, 56 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance/build/VCoreBlackBox2.1.0-en-20261204-windows-x64.exe) · [Documentation](./test/BlackBox%20Governance/docs/) · [Test report](./test/BlackBox%20Governance/docs/BlackBox-Governance-Test-Report-EN.pdf) · [Validation results](./test/BlackBox%20Governance/build/Windows-Validation-EN.json)
+
+This unsigned installer passed 26 checks on Windows 10 Pro 22H2 x64. Independent Windows 11 validation is pending. Follow your IT team's software approval process. For partner activation, select **I have a license** and use the key provided privately by VoigtCore.
+
+| File | SHA-256 |
+| --- | --- |
+| ZIP | `10C77F303920F528619388FDDDDA85936E64672334AE60F5D16BE7B54BA548D5` |
+| EXE | `62F44A4B82FC20B04E77F3611776E64F832E7F3E5FB99177BC86B043B2D2C69A` |
 
 **Revisão:** 7 de novembro de 2026
 

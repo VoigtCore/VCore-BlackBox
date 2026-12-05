@@ -4,15 +4,15 @@
   "version": "2.1.0",
   "platform": "windows-x64",
   "status": "PASSED_WITHIN_TEST_SCOPE",
-  "installer": "VCoreBlackBox2.1.0-en-20261204-windows-x64.exe",
-  "installerSha256": "62F44A4B82FC20B04E77F3611776E64F832E7F3E5FB99177BC86B043B2D2C69A",
-  "installerBytes": 56003218,
+  "installer": "VCoreBlackBox2.1.0-en-20261205-windows-x64.exe",
+  "installerSha256": "E50DA95DDC38CA729D6331EBBB1F7257429F2A30CBEB1B2712D9483CE1E8B6B8",
+  "installerBytes": 56752996,
   "signature": "UNSIGNED_TEST_CANDIDATE",
-  "testedAt": "2026-12-04T16:34:17.5248704Z",
+  "testedAt": "2026-12-05T03:28:05.7660943Z",
   "host": {
     "operatingSystem": "Microsoft Windows 10 Pro",
     "version": "10.0.19045.0",
-    "profile": "Separate application, data and profile folders on one workstation"
+    "profile": "Isolated directories on one workstation"
   },
   "applicationArchive": {
     "verification": "Byte-for-byte equality with the previously tested application archive. Original application suite: 1623 passed.",
@@ -22,12 +22,6 @@
     "catalogRows": 0,
     "sqliteQuickCheck": "ok",
     "foreignKeyViolations": 0
-  },
-  "setupChecks": {
-    "windowsPowerShellAddressCasesPassed": 5,
-    "progressLabelsMeasured": 8,
-    "invalidPackage": "Rejected incorrect checksum in an isolated installer-script fixture before any application files were deployed. English diagnostic recorded.",
-    "firstLaunch": "Ran the packaged first-launch function with actual Windows shortcut arguments, then confirmed the local address against launcher status."
   },
   "installation": {
     "installerExists": true,
@@ -67,7 +61,7 @@
       "status": 200
     },
     {
-      "route": "activity-day?day=2026-12-04",
+      "route": "activity-day?day=2026-12-05",
       "status": 200
     },
     {
@@ -86,11 +80,17 @@
     "browser": "158.0.8127.89",
     "mode": "Clean browser, local read-only GET requests. Activation and external requests blocked."
   },
-  "scope": "One fresh installation, two updates, opening, reopening and removal in a disposable Windows profile. Chrome was started by the test harness. The setup window was rendered separately from the unattended run.",
+  "regression": {
+    "priorBuild": "en-20261204",
+    "reproduction": "Previous setup stopped the supervisor but retained a running tray and failed to move the application directory on Windows. Three data links were absent after failure.",
+    "repair": "New setup closed the matching tray, restored all three junctions, retained the previous application and finished with exit code 0. The test account marker and database remained accessible.",
+    "liveUpdate": "Updated with the supervisor and tray running. Verified the old supervisor exited, the tray was closed and the account marker and port selection survived."
+  },
+  "scope": "Windows 10 x64 on one host. Automated setup without a default-browser handoff. Chrome opened by the test harness. Use a short local path. A separate deeply nested QA extraction exceeded Windows path limits.",
   "qualificationPending": [
-    "Independent Windows 10 and Windows 11 hosts",
-    "Interactive default-browser association and shell handoff",
-    "Publisher signature",
-    "Activation and capture on an authorized workstation"
+    "Independent Windows 11 validation",
+    "Authenticode signing",
+    "Confirmation on the affected workstation",
+    "Real paid activation and provider settlement"
   ]
 }

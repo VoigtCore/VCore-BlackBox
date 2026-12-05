@@ -1,6 +1,20 @@
 VOIGTCORE  /  BLACKBOX GOVERNANCE
 Windows x64 pilot  |  Installation and activation
 
+5 December 2026  |  Windows setup repair
+Use the 20261205 EXE in build. If a previous update failed while closing
+BlackBox, sign in with the same Windows account. Close any terminal or
+Explorer window inside the application folder. Run the new setup once.
+Do not uninstall, remove your data, or enter a different license key.
+Setup checks the previous session and reconnects missing data folders.
+Afterward open BlackBox and check your history and license status.
+If Windows still reports a lock, restart Windows and retry once. For
+a storage conflict, stop and contact support. Share only the error and
+time from install.log after redacting names, paths and any credentials.
+
+The PDF test report covers the earlier baseline. For the current EXE
+see build/Windows-Validation-EN.json and build/build-manifest.json.
+
 Minimum: Windows 10 22H2 x64. Windows 11 x64 is a pilot target.
 Use the intended Windows account. Before updating an existing installation,
 verify your recovery point. See the Operator Guide in docs.

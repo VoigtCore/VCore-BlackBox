@@ -1,7 +1,7 @@
-VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R4
+VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R5
 Windows x64 evaluation   |   7 December 2026   |   English
-Installer   build/VCoreBlackBox2.1.0-en-20261207-r4-windows-x64.exe
-SHA-256     1400BA12DD3991A95FA693B0498EB986F03E7EF2835AA03686E44A22702F8D5F
+Installer   build/VCoreBlackBox2.1.0-en-20261207-r5-windows-x64.exe
+SHA-256     32C75F31BFF827DBF86A65A6BC5B92A49E9366A900CF1BD764A975BC684B4C2B
 
 Use the same Windows account for an update. Keep your existing data and
 license. Close any terminal inside the installation directory. If a file
@@ -55,7 +55,11 @@ Create a disposable text file in a monitored folder, edit it and confirm
 the changes in File history and the activity grid for the same day.
 Allow a refresh cycle. Check the capture warning if events are missing.
 A connection indicator cannot establish uninterrupted historical coverage.
-In Activity time, opt in to Codex session metadata only if authorized.
+If there is no saved preference, interactive setup offers local reading of
+Codex session metadata. The box starts checked. Clear it before choosing
+Install to decline. Allow this only with authorization. Unattended setup
+leaves the feature off unless explicitly authorized. Existing choices take
+precedence. Review or change this setting in Activity time.
 You may revoke it there. Existing history is preserved. This preference
 does not enable background quota polling or signed tool hooks.
 A running process cannot establish authorship. Unavailable means the

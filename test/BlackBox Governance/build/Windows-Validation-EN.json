@@ -1,11 +1,16 @@
 {
-  "build": "en-20261207-r4",
-  "installer": "VCoreBlackBox2.1.0-en-20261207-r4-windows-x64.exe",
-  "sha256": "1400BA12DD3991A95FA693B0498EB986F03E7EF2835AA03686E44A22702F8D5F",
-  "testedAt": "2026-12-07T18:09:10.1604732Z",
+  "build": "en-20261207-r5",
+  "installer": "VCoreBlackBox2.1.0-en-20261207-r5-windows-x64.exe",
+  "sha256": "32C75F31BFF827DBF86A65A6BC5B92A49E9366A900CF1BD764A975BC684B4C2B",
+  "signature": "UNSIGNED_TEST_CANDIDATE",
+  "status": "PASSED_WITHIN_TEST_SCOPE",
+  "testedAt": "2026-12-07T19:36:06.1505744Z",
   "platform": "Microsoft Windows 10 Pro",
   "windowsBuild": "10.0.19045.0",
   "installation": {
+    "silentWithoutConsent": true,
+    "isolatedMetadataChoice": true,
+    "metadataOptOutPreserved": true,
     "installerExists": true,
     "installedRuntime": true,
     "installedUi": true,
@@ -63,11 +68,10 @@
     "browser": "158.0.8127.108",
     "mode": "Clean browser, local read-only GET requests. Activation and external requests blocked."
   },
-  "accountRecovery": "After removing only the test junction, the Windows launcher reconnected the original account directory and recovered its test marker. The next update ran while the service was active.",
+  "accountRecovery": "The isolated account junction was removed. The launcher restored access to the preserved test marker. An update also completed while the service was running.",
   "licensing": {
-    "module": "app/shared/security/remoteCommerceClient.js",
-    "sha256": "7c5aee259356a4a90cc0d29cb462f9645a7e820d3b3e7c9e882eb520c7f20db0",
     "node": "v22.23.2",
+    "sha256": "7c5aee259356a4a90cc0d29cb462f9645a7e820d3b3e7c9e882eb520c7f20db0",
     "noExternalRequests": true,
     "syntheticClock": true,
     "independentWorkerProcesses": 20,
@@ -194,28 +198,41 @@
       }
     ]
   },
-  "scope": "Automated setup with separate Windows directories on one host. Chrome opened by the harness. Synthetic identity, clock, signing keys and network for license scenarios. No live key activation or payment.",
-  "pending": [
-    "Reboot of the target PC with an existing activation",
-    "Independent Windows 11 host",
-    "Publisher signature"
-  ],
-  "status": "PASSED_WITHIN_TEST_SCOPE",
-  "signature": "UNSIGNED_TEST_CANDIDATE",
   "home": {
     "browser": "158.0.8127.108",
-    "scenarios": 2,
-    "fixtureScope": "Isolated summary and missing evidence. Four cards, English, date change and timeline. PDF, CSV and JSON response fixtures exercise download handling only."
+    "scenarios": [
+      {
+        "scenario": "linked",
+        "english": true,
+        "pageErrors": 0,
+        "networkForwarded": 0
+      },
+      {
+        "scenario": "turns",
+        "english": true,
+        "pageErrors": 0,
+        "networkForwarded": 0
+      },
+      {
+        "scenario": "presence",
+        "english": true,
+        "pageErrors": 0,
+        "networkForwarded": 0
+      },
+      {
+        "scenario": "missing",
+        "english": true,
+        "pageErrors": 0,
+        "networkForwarded": 0
+      }
+    ]
   },
-  "regressions": [
-    "Split directory watches survive refresh and are dropped after root removal.",
-    "Agency metadata is opt-in and can be revoked. Other preferences remain intact.",
-    "The activity grid counts useful file changes with the summary classifier.",
-    "A denied native receiver stops observation. A fresh license check is required before restart."
-  ],
-  "limits": [
-    "The first harness run held a console stream open. The complete suite was rerun with a separate launcher process.",
-    "No independent evaluation of capture completeness on a customer drive.",
-    "No live paid transaction, production license activation or real OS reboot."
+  "scope": "Automated checks on one Windows host with an isolated profile and application folders. The installed browser probe allowed only local GET requests. Home and licensing scenarios used synthetic fixtures.",
+  "pending": [
+    "Real Windows sign-in after a reboot",
+    "Independent workstation validation",
+    "Production activation and payments",
+    "Live observation completeness and attribution on a customer drive",
+    "Publisher signing"
   ]
 }

@@ -1,23 +1,29 @@
 # BlackBox Governance
 
-## BlackBox Governance 2.1.0 · Windows x64 pilot · 7 December 2026 · R4
+## BlackBox Governance 2.1.0 · Windows x64 pilot · 7 December 2026 · R5
 
 [Download the English walkthrough (MP4, 2 min 47 s)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox-Governance-Walkthrough-EN.mp4) to explore a sample investigation before installing the software.
 
 **[Download the complete Windows package (ZIP, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance.zip)**
 
-Choose **Extract All**, open **BlackBox Governance**, then read [START-HERE.txt](./test/BlackBox%20Governance/START-HERE.txt). The ZIP includes the installer, four English guides and reports, and file checksums. **If setup previously stopped while closing BlackBox**, run the December 7 R4 installer under the same Windows account. Keep your data folder. This update closes the matching tray and reconnects missing history, recovery and account links. Check your history and license after setup. See START-HERE for recovery steps.
+Choose **Extract All**, open **BlackBox Governance**, then read [START-HERE.txt](./test/BlackBox%20Governance/START-HERE.txt). The ZIP includes the installer, four English guides and reports, and file checksums. **If setup previously stopped while closing BlackBox**, run the December 7 R5 installer under the same Windows account. Keep your data folder. This update closes the matching tray and reconnects missing history, recovery and account links. Check your history and license after setup. See START-HERE for recovery steps.
 
-[Standalone installer (EXE, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance/build/VCoreBlackBox2.1.0-en-20261207-r4-windows-x64.exe) · [Documentation](./test/BlackBox%20Governance/docs/) · [Earlier baseline report](./test/BlackBox%20Governance/docs/BlackBox-Governance-Test-Report-EN.pdf) · [R4 validation results](./test/BlackBox%20Governance/build/Windows-Validation-EN.json)
+[Standalone installer (EXE, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance/build/VCoreBlackBox2.1.0-en-20261207-r5-windows-x64.exe) · [Documentation](./test/BlackBox%20Governance/docs/) · [Earlier baseline report](./test/BlackBox%20Governance/docs/BlackBox-Governance-Test-Report-EN.pdf) · [R5 validation results](./test/BlackBox%20Governance/build/Windows-Validation-EN.json)
 
-This unsigned installer passed 27 checks, including an update with BlackBox running, on Windows 10 Pro 22H2 x64. Independent Windows 11 validation is pending. Follow your IT team's software approval process. For partner activation, select **I have a license** and use the key provided privately by VoigtCore.
+This unsigned installer passed 30 checks, including an update with BlackBox running, on Windows 10 Pro 22H2 x64. Independent Windows 11 validation is pending. Follow your IT team's software approval process. For partner activation, select **I have a license** and use the key provided privately by VoigtCore.
 
-R4 starts quietly at Windows sign-in. Open the desktop shortcut to access the dashboard. The activity grid now uses the summary filter for useful file actions. Session metadata is optional and can be disabled in Activity time. An unavailable AI count indicates missing evidence. See the current validation report for test scope and remaining checks.
+### AI activity in R5
+
+The fourth card shows actions linked to an AI tool when supporting evidence exists. Otherwise it shows observed Codex turns or actions recorded while an AI process was present. The label identifies the unit. Neither session timing nor process presence establishes who edited a file. Open the card for details. Activity time separates observed turns, overlap with human input and periods without observed input. Gaps remain unclassified.
+
+Interactive setup preselects local Codex session metadata reading when no preference exists. Review the notice before installing. Clear the checkbox to decline. The choice persists across updates and can be changed in Activity time. Unattended setup requires explicit authorization for a new preference. The feature reads local session logs for timing, working directories, model and token counters. It does not authorize signed hooks or background account polling. Other supported AI tools may be detected as processes without turn-level data.
+
+R5 improves discovery of resumed sessions, child sessions and large records. Counts may be incomplete where logs are inaccessible or limits are reached. Repeated or cached input contributes to processed token counts. Use the provider's statement to establish billed usage.
 
 | File | SHA-256 |
 | --- | --- |
-| ZIP | `E3E77D8D3807618F81F1E52747CC33D53AB0AEC612089885D8CB343FCEF5811D` |
-| EXE | `1400BA12DD3991A95FA693B0498EB986F03E7EF2835AA03686E44A22702F8D5F` |
+| ZIP | `D659C7D21EC6E829B8CD4619562FBFECCB8F5B53D9CF5877CB84F3EC69AB373F` |
+| EXE | `32C75F31BFF827DBF86A65A6BC5B92A49E9366A900CF1BD764A975BC684B4C2B` |
 
 **Revisão:** 7 de novembro de 2026
 

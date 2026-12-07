@@ -1,28 +1,10 @@
 {
-  "product": "BlackBox Governance",
-  "publisher": "VoigtCore",
-  "version": "2.1.0",
-  "platform": "windows-x64",
-  "status": "PASSED_WITHIN_TEST_SCOPE",
-  "installer": "VCoreBlackBox2.1.0-en-20261205-windows-x64.exe",
-  "installerSha256": "E50DA95DDC38CA729D6331EBBB1F7257429F2A30CBEB1B2712D9483CE1E8B6B8",
-  "installerBytes": 56752996,
-  "signature": "UNSIGNED_TEST_CANDIDATE",
-  "testedAt": "2026-12-05T03:28:05.7660943Z",
-  "host": {
-    "operatingSystem": "Microsoft Windows 10 Pro",
-    "version": "10.0.19045.0",
-    "profile": "Isolated directories on one workstation"
-  },
-  "applicationArchive": {
-    "verification": "Byte-for-byte equality with the previously tested application archive. Original application suite: 1623 passed.",
-    "archiveSha256": "8BFB9D6B40BA2BB0EA3553CAB814B8B969A5029FC2DF1F82E019351C3A8FB567",
-    "files": 4082,
-    "catalogTables": 76,
-    "catalogRows": 0,
-    "sqliteQuickCheck": "ok",
-    "foreignKeyViolations": 0
-  },
+  "build": "en-20261207-r4",
+  "installer": "VCoreBlackBox2.1.0-en-20261207-r4-windows-x64.exe",
+  "sha256": "1400BA12DD3991A95FA693B0498EB986F03E7EF2835AA03686E44A22702F8D5F",
+  "testedAt": "2026-12-07T18:09:10.1604732Z",
+  "platform": "Microsoft Windows 10 Pro",
+  "windowsBuild": "10.0.19045.0",
   "installation": {
     "installerExists": true,
     "installedRuntime": true,
@@ -42,6 +24,7 @@
     "telegramShortcut": true,
     "uninstallShortcut": true,
     "startupShortcut": true,
+    "silentLogon": true,
     "shortcutUsesOfficialIcon": true,
     "installedLauncher": "PASSED",
     "reopenReusesSupervisor": "PASSED",
@@ -51,7 +34,7 @@
     "uninstallPreservedMemory": true,
     "uninstallPreservedCommerce": true
   },
-  "readOnlyChecks": [
+  "requests": [
     {
       "route": "trace/status",
       "status": 200
@@ -61,7 +44,7 @@
       "status": 200
     },
     {
-      "route": "activity-day?day=2026-12-05",
+      "route": "activity-day?day=2026-12-07",
       "status": 200
     },
     {
@@ -73,24 +56,166 @@
       "status": 200
     }
   ],
-  "installedInterface": {
+  "browser": {
     "licenseGet": 200,
     "language": "en-US",
     "firstLaunch": "Activate BlackBox Governance",
-    "browser": "158.0.8127.89",
+    "browser": "158.0.8127.108",
     "mode": "Clean browser, local read-only GET requests. Activation and external requests blocked."
   },
-  "regression": {
-    "priorBuild": "en-20261204",
-    "reproduction": "Previous setup stopped the supervisor but retained a running tray and failed to move the application directory on Windows. Three data links were absent after failure.",
-    "repair": "New setup closed the matching tray, restored all three junctions, retained the previous application and finished with exit code 0. The test account marker and database remained accessible.",
-    "liveUpdate": "Updated with the supervisor and tray running. Verified the old supervisor exited, the tray was closed and the account marker and port selection survived."
+  "accountRecovery": "After removing only the test junction, the Windows launcher reconnected the original account directory and recovered its test marker. The next update ran while the service was active.",
+  "licensing": {
+    "module": "app/shared/security/remoteCommerceClient.js",
+    "sha256": "7c5aee259356a4a90cc0d29cb462f9645a7e820d3b3e7c9e882eb520c7f20db0",
+    "node": "v22.23.2",
+    "noExternalRequests": true,
+    "syntheticClock": true,
+    "independentWorkerProcesses": 20,
+    "tests": [
+      {
+        "name": "Annual activation",
+        "active": true,
+        "reason": null,
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "New process offline +1h",
+        "active": true,
+        "reason": null,
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Changed synthetic machine blocked",
+        "active": false,
+        "reason": "COMMERCE_IDENTITY_CONFLICT",
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Original machine remains valid",
+        "active": true,
+        "reason": null,
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Offline 1 ms before deadline",
+        "active": true,
+        "reason": null,
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Offline at 24h requires refresh",
+        "active": false,
+        "reason": "ENTITLEMENT_REFRESH_REQUIRED",
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Network restored, signed refresh",
+        "active": true,
+        "reason": null,
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "Offline again after restart",
+        "active": true,
+        "reason": null,
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Signed revocation",
+        "active": false,
+        "reason": "ENTITLEMENT_DENIED",
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "Revocation survives restart offline",
+        "active": false,
+        "reason": "ENTITLEMENT_DENIED",
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Replay denied",
+        "active": false,
+        "reason": "COMMERCE_SIGNATURE_OR_STATE_REJECTED",
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "30-day activation",
+        "active": true,
+        "reason": null,
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "Refresh before expiry",
+        "active": true,
+        "reason": null,
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "Offline 1 ms before expiry",
+        "active": true,
+        "reason": null,
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Offline exact expiry",
+        "active": false,
+        "reason": "ENTITLEMENT_EXPIRED",
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Reconnected expired license",
+        "active": false,
+        "reason": "ENTITLEMENT_DENIED",
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "Authority test activation",
+        "active": true,
+        "reason": null,
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "HTTP 403",
+        "active": false,
+        "reason": "COMMERCE_AUTHORITY_DENIED",
+        "transport": "simulated HTTP"
+      },
+      {
+        "name": "HTTP refusal persisted offline",
+        "active": false,
+        "reason": "COMMERCE_AUTHORITY_DENIED",
+        "transport": "OFFLINE"
+      },
+      {
+        "name": "Different binding activation",
+        "active": false,
+        "reason": "COMMERCE_SIGNATURE_OR_STATE_REJECTED",
+        "transport": "simulated HTTP"
+      }
+    ]
   },
-  "scope": "Windows 10 x64 on one host. Automated setup without a default-browser handoff. Chrome opened by the test harness. Use a short local path. A separate deeply nested QA extraction exceeded Windows path limits.",
-  "qualificationPending": [
-    "Independent Windows 11 validation",
-    "Authenticode signing",
-    "Confirmation on the affected workstation",
-    "Real paid activation and provider settlement"
+  "scope": "Automated setup with separate Windows directories on one host. Chrome opened by the harness. Synthetic identity, clock, signing keys and network for license scenarios. No live key activation or payment.",
+  "pending": [
+    "Reboot of the target PC with an existing activation",
+    "Independent Windows 11 host",
+    "Publisher signature"
+  ],
+  "status": "PASSED_WITHIN_TEST_SCOPE",
+  "signature": "UNSIGNED_TEST_CANDIDATE",
+  "home": {
+    "browser": "158.0.8127.108",
+    "scenarios": 2,
+    "fixtureScope": "Isolated summary and missing evidence. Four cards, English, date change and timeline. PDF, CSV and JSON response fixtures exercise download handling only."
+  },
+  "regressions": [
+    "Split directory watches survive refresh and are dropped after root removal.",
+    "Agency metadata is opt-in and can be revoked. Other preferences remain intact.",
+    "The activity grid counts useful file changes with the summary classifier.",
+    "A denied native receiver stops observation. A fresh license check is required before restart."
+  ],
+  "limits": [
+    "The first harness run held a console stream open. The complete suite was rerun with a separate launcher process.",
+    "No independent evaluation of capture completeness on a customer drive.",
+    "No live paid transaction, production license activation or real OS reboot."
   ]
 }

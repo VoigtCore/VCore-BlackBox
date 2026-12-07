@@ -1,21 +1,23 @@
 # BlackBox Governance
 
-## BlackBox Governance 2.1.0 · Windows x64 pilot · 5 December 2026
+## BlackBox Governance 2.1.0 · Windows x64 pilot · 7 December 2026 · R4
 
 [Download the English walkthrough (MP4, 2 min 47 s)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox-Governance-Walkthrough-EN.mp4) to explore a sample investigation before installing the software.
 
 **[Download the complete Windows package (ZIP, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance.zip)**
 
-Choose **Extract All**, open **BlackBox Governance**, then read [START-HERE.txt](./test/BlackBox%20Governance/START-HERE.txt). The ZIP includes the installer, four English guides and reports, and file checksums. **If setup previously stopped while closing BlackBox**, run the December 5 installer under the same Windows account. Keep your data folder. This update closes the matching tray and reconnects missing history, recovery and account links. Check your history and license after setup. See START-HERE for recovery steps.
+Choose **Extract All**, open **BlackBox Governance**, then read [START-HERE.txt](./test/BlackBox%20Governance/START-HERE.txt). The ZIP includes the installer, four English guides and reports, and file checksums. **If setup previously stopped while closing BlackBox**, run the December 7 R4 installer under the same Windows account. Keep your data folder. This update closes the matching tray and reconnects missing history, recovery and account links. Check your history and license after setup. See START-HERE for recovery steps.
 
-[Standalone installer (EXE, 56 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance/build/VCoreBlackBox2.1.0-en-20261205-windows-x64.exe) · [Documentation](./test/BlackBox%20Governance/docs/) · [Earlier baseline report](./test/BlackBox%20Governance/docs/BlackBox-Governance-Test-Report-EN.pdf) · [December 5 validation results](./test/BlackBox%20Governance/build/Windows-Validation-EN.json)
+[Standalone installer (EXE, 57 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance/build/VCoreBlackBox2.1.0-en-20261207-r4-windows-x64.exe) · [Documentation](./test/BlackBox%20Governance/docs/) · [Earlier baseline report](./test/BlackBox%20Governance/docs/BlackBox-Governance-Test-Report-EN.pdf) · [R4 validation results](./test/BlackBox%20Governance/build/Windows-Validation-EN.json)
 
-This unsigned installer passed 26 checks, including an update with BlackBox running, on Windows 10 Pro 22H2 x64. Independent Windows 11 validation is pending. Follow your IT team's software approval process. For partner activation, select **I have a license** and use the key provided privately by VoigtCore.
+This unsigned installer passed 27 checks, including an update with BlackBox running, on Windows 10 Pro 22H2 x64. Independent Windows 11 validation is pending. Follow your IT team's software approval process. For partner activation, select **I have a license** and use the key provided privately by VoigtCore.
+
+R4 starts quietly at Windows sign-in. Open the desktop shortcut to access the dashboard. The activity grid now uses the summary filter for useful file actions. Session metadata is optional and can be disabled in Activity time. An unavailable AI count indicates missing evidence. See the current validation report for test scope and remaining checks.
 
 | File | SHA-256 |
 | --- | --- |
-| ZIP | `60276B0519F5ABB3586A462151DE41B6B8DA86EA70B7482734B9BB360BDE2AD9` |
-| EXE | `E50DA95DDC38CA729D6331EBBB1F7257429F2A30CBEB1B2712D9483CE1E8B6B8` |
+| ZIP | `E3E77D8D3807618F81F1E52747CC33D53AB0AEC612089885D8CB343FCEF5811D` |
+| EXE | `1400BA12DD3991A95FA693B0498EB986F03E7EF2835AA03686E44A22702F8D5F` |
 
 **Revisão:** 7 de novembro de 2026
 

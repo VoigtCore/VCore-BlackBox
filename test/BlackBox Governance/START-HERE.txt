@@ -1,19 +1,16 @@
-VOIGTCORE  /  BLACKBOX GOVERNANCE
-Windows x64 pilot  |  Installation and activation
+VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R4
+Windows x64 evaluation   |   7 December 2026   |   English
+Installer   build/VCoreBlackBox2.1.0-en-20261207-r4-windows-x64.exe
+SHA-256     1400BA12DD3991A95FA693B0498EB986F03E7EF2835AA03686E44A22702F8D5F
 
-5 December 2026  |  Windows setup repair
-Use the 20261205 EXE in build. If a previous update failed while closing
-BlackBox, sign in with the same Windows account. Close any terminal or
-Explorer window inside the application folder. Run the new setup once.
-Do not uninstall, remove your data, or enter a different license key.
-Setup checks the previous session and reconnects missing data folders.
-Afterward open BlackBox and check your history and license status.
-If Windows still reports a lock, restart Windows and retry once. For
-a storage conflict, stop and contact support. Share only the error and
-time from install.log after redacting names, paths and any credentials.
+Use the same Windows account for an update. Keep your existing data and
+license. Close any terminal inside the installation directory. If a file
+remains locked, use Stop VCore BlackBox from Start, then run setup again.
+Windows sign-in starts the service quietly. Use the desktop shortcut to open
+the dashboard. Check the license and history after an update or restart.
 
-The PDF test report covers the earlier baseline. For the current EXE
-see build/Windows-Validation-EN.json and build/build-manifest.json.
+The four PDFs cover the earlier baseline. For this build use
+build/Windows-Validation-EN.json and build/build-manifest.json.
 
 Minimum: Windows 10 22H2 x64. Windows 11 x64 is a pilot target.
 Use the intended Windows account. Before updating an existing installation,
@@ -49,11 +46,22 @@ Choose "I have a license" and enter your private key. Skip the trial.
 Select "Activate on this machine". Activation needs HTTPS
 access to control.voigtcore.com.br.
 
-Each partner key covers one computer for 30 days (720 hours) from its first
-acceptance by the service. If interrupted, retry with the same key, computer
+Use the term issued with your key. The 30-day evaluation begins at first
+successful activation. If interrupted, retry with the same key, computer
 and Windows account. Check the expiry date and reopen from the shortcut.
 
-5  Get help
+5  Verify observation
+Create a disposable text file in a monitored folder, edit it and confirm
+the changes in File history and the activity grid for the same day.
+Allow a refresh cycle. Check the capture warning if events are missing.
+A connection indicator cannot establish uninterrupted historical coverage.
+In Activity time, opt in to Codex session metadata only if authorized.
+You may revoke it there. Existing history is preserved. This preference
+does not enable background quota polling or signed tool hooks.
+A running process cannot establish authorship. Unavailable means the
+required evidence is missing. Zero is a count within available evidence.
+
+6  Get help
 Send VoigtCore the step, Windows version (run winver), installer filename,
 time with time zone and exact error with private details removed. Never send
 keys, license screenshots, full logs, databases or customer records.

@@ -1,13 +1,11 @@
-VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R5
-Windows x64 evaluation   |   7 December 2026   |   English
-Installer   build/VCoreBlackBox2.1.0-en-20261207-r5-windows-x64.exe
-SHA-256     32C75F31BFF827DBF86A65A6BC5B92A49E9366A900CF1BD764A975BC684B4C2B
+VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R7
+Windows x64 evaluation   |   8 December 2026   |   English
+Installer   build/Instalar-BlackBox-R7.exe
+SHA-256     7CFCC234813F67210651C4C61CCF5282D5E7969ACC828DBBD907BB37F0A02F7F
 
-Use the same Windows account for an update. Keep your existing data and
-license. Close any terminal inside the installation directory. If a file
-remains locked, use Stop VCore BlackBox from Start, then run setup again.
-Windows sign-in starts the service quietly. Use the desktop shortcut to open
-the dashboard. Check the license and history after an update or restart.
+Use the same Windows account. R7 installs into a verified empty folder
+even when Windows blocks renaming it. Keep your data and license files.
+You can update directly without uninstalling.
 
 The four PDFs cover the earlier baseline. For this build use
 build/Windows-Validation-EN.json and build/build-manifest.json.
@@ -28,13 +26,19 @@ Keep security controls enabled.
 
 Open PowerShell in the extracted build folder and run:
 
-Get-FileHash -Algorithm SHA256 -LiteralPath (Get-Item *.exe).FullName
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Instalar-BlackBox-R7.exe
 
 Compare all 64 characters with the EXE hash supplied by VoigtCore.
 The ZIP hash is different. Stop if the EXE is missing or the hash differs.
 
 3  Install and open
-Double-click the verified EXE once. Setup checks the local service and opens
+For an optional preflight, run Testar-BlackBox-R7.exe in the extracted
+build folder. Keep the original filenames. The test prompts are in
+Portuguese. Choose OK. The test uses temporary folders and checks setup
+and removal without activating a license. It retains the temporary data.
+Check Resultado-R7-*.txt beside the test tool before continuing.
+
+Double-click Instalar-BlackBox-R7.exe once. Setup checks the local service and opens
 your browser. If setup fails, record the last step and error. Keep your data.
 
 The address http://127.0.0.1 followed by a port points to this computer.
@@ -56,8 +60,8 @@ the changes in File history and the activity grid for the same day.
 Allow a refresh cycle. Check the capture warning if events are missing.
 A connection indicator cannot establish uninterrupted historical coverage.
 If there is no saved preference, interactive setup offers local reading of
-Codex session metadata. The box starts checked. Clear it before choosing
-Install to decline. Allow this only with authorization. Unattended setup
+Codex session metadata. Setup does not install Codex. The box starts checked. Clear it before choosing
+Continue to decline. Allow this only with authorization. Unattended setup
 leaves the feature off unless explicitly authorized. Existing choices take
 precedence. Review or change this setting in Activity time.
 You may revoke it there. Existing history is preserved. This preference
@@ -65,7 +69,12 @@ does not enable background quota polling or signed tool hooks.
 A running process cannot establish authorship. Unavailable means the
 required evidence is missing. Zero is a count within available evidence.
 
-6  Get help
+6  Optional removal
+Run Remove-BlackBox.exe and confirm. The remover archives the program
+and preserves local history and license files. The archive uses disk space.
+Removing the software does not cancel a subscription.
+
+7  Get help
 Send VoigtCore the step, Windows version (run winver), installer filename,
 time with time zone and exact error with private details removed. Never send
 keys, license screenshots, full logs, databases or customer records.
@@ -73,4 +82,5 @@ keys, license screenshots, full logs, databases or customer records.
 If support requests an excerpt, redact it first. Default log locations:
 
 Setup    %LOCALAPPDATA%\VoigtCore\BlackBox\install.log
+Bootstrap  %LOCALAPPDATA%\VoigtCore\BlackBox\setup-bootstrap.log
 Startup  %LOCALAPPDATA%\Programs\VCoreBlackBox\runtime\launcher.log

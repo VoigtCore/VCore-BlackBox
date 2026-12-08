@@ -1,13 +1,11 @@
 {
-  "build": "en-20261207-r5",
-  "installer": "VCoreBlackBox2.1.0-en-20261207-r5-windows-x64.exe",
-  "sha256": "32C75F31BFF827DBF86A65A6BC5B92A49E9366A900CF1BD764A975BC684B4C2B",
-  "signature": "UNSIGNED_TEST_CANDIDATE",
-  "status": "PASSED_WITHIN_TEST_SCOPE",
-  "testedAt": "2026-12-07T19:36:06.1505744Z",
+  "product": "VCore BlackBox",
+  "version": "2.1.0",
   "platform": "Microsoft Windows 10 Pro",
-  "windowsBuild": "10.0.19045.0",
-  "installation": {
+  "hostBuild": "10.0.19045.0",
+  "testedAt": "2026-12-08T18:25:19.9107583Z",
+  "installerSha256": "7CFCC234813F67210651C4C61CCF5282D5E7969ACC828DBBD907BB37F0A02F7F",
+  "checks": {
     "silentWithoutConsent": true,
     "isolatedMetadataChoice": true,
     "metadataOptOutPreserved": true,
@@ -35,11 +33,18 @@
     "reopenReusesSupervisor": "PASSED",
     "endpointChoicePreservedOnUpdate": "PASSED",
     "runtime": "PASSED",
+    "emptyDirectoryInstall": true,
+    "lockedEmptyDirectory": true,
+    "malformedPackageRepair": true,
+    "shortcutsRemoved": true,
+    "databaseUnchangedByRemoval": true,
     "uninstallRemovedApplication": true,
     "uninstallPreservedMemory": true,
-    "uninstallPreservedCommerce": true
+    "uninstallPreservedCommerce": true,
+    "reinstallWithEncryptedHistory": true,
+    "commerceAfterReinstall": true
   },
-  "requests": [
+  "apiChecks": [
     {
       "route": "trace/status",
       "status": 200
@@ -49,7 +54,7 @@
       "status": 200
     },
     {
-      "route": "activity-day?day=2026-12-07",
+      "route": "activity-day?day=2026-12-08",
       "status": 200
     },
     {
@@ -61,178 +66,42 @@
       "status": 200
     }
   ],
-  "browser": {
+  "status": "PASSED",
+  "revision": "R7",
+  "scope": "Isolated Windows 10 x64 evaluation. Setup and removal ran in unattended QA mode. The repair fixture used the legacy 2.1 receipt without dataRoot and a damaged package file.",
+  "baseline": "The R6 logs on December 8 classified the destination as empty, then reported a sharing violation in Directory.Move during the locked phase. The lock owner is unknown. The Windows 10 test held an open directory handle denying delete sharing, confirmed Win32 error 32 on rename, then installed in place with the same handle still open.",
+  "destinationTests": [
+    "PASS new -> fresh",
+    "PASS empty -> empty",
+    "PASS residual -> launcher-residue",
+    "PASS foreign -> destination-unknown",
+    "PASS unrecognized-log -> destination-unknown",
+    "PASS file -> destination-file",
+    "PASS junction -> destination-link",
+    "PASS nested -> destination-link",
+    "PASS broken-package -> destination-unknown",
+    "PASS conflict -> destination-conflict",
+    "PASS no-history -> memory",
+    "PASS zero-db -> memory",
+    "PASS missing-package -> repair",
+    "PASS legacy -> upgrade",
+    "PASS prior-2.1 -> repair",
+    "PASS wrong-data -> destination-conflict",
+    "PASS partial-move -> repair",
+    "PASS partial-wrong-target -> destination-unknown"
+  ],
+  "registrationTest": "Mock Windows registration with real matching and conflicting NTFS directory junctions.",
+  "firstLaunch": {
     "licenseGet": 200,
     "language": "en-US",
     "firstLaunch": "Activate BlackBox Governance",
     "browser": "158.0.8127.108",
     "mode": "Clean browser, local read-only GET requests. Activation and external requests blocked."
   },
-  "accountRecovery": "The isolated account junction was removed. The launcher restored access to the preserved test marker. An update also completed while the service was running.",
-  "licensing": {
-    "node": "v22.23.2",
-    "sha256": "7c5aee259356a4a90cc0d29cb462f9645a7e820d3b3e7c9e882eb520c7f20db0",
-    "noExternalRequests": true,
-    "syntheticClock": true,
-    "independentWorkerProcesses": 20,
-    "tests": [
-      {
-        "name": "Annual activation",
-        "active": true,
-        "reason": null,
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "New process offline +1h",
-        "active": true,
-        "reason": null,
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Changed synthetic machine blocked",
-        "active": false,
-        "reason": "COMMERCE_IDENTITY_CONFLICT",
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Original machine remains valid",
-        "active": true,
-        "reason": null,
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Offline 1 ms before deadline",
-        "active": true,
-        "reason": null,
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Offline at 24h requires refresh",
-        "active": false,
-        "reason": "ENTITLEMENT_REFRESH_REQUIRED",
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Network restored, signed refresh",
-        "active": true,
-        "reason": null,
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "Offline again after restart",
-        "active": true,
-        "reason": null,
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Signed revocation",
-        "active": false,
-        "reason": "ENTITLEMENT_DENIED",
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "Revocation survives restart offline",
-        "active": false,
-        "reason": "ENTITLEMENT_DENIED",
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Replay denied",
-        "active": false,
-        "reason": "COMMERCE_SIGNATURE_OR_STATE_REJECTED",
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "30-day activation",
-        "active": true,
-        "reason": null,
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "Refresh before expiry",
-        "active": true,
-        "reason": null,
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "Offline 1 ms before expiry",
-        "active": true,
-        "reason": null,
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Offline exact expiry",
-        "active": false,
-        "reason": "ENTITLEMENT_EXPIRED",
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Reconnected expired license",
-        "active": false,
-        "reason": "ENTITLEMENT_DENIED",
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "Authority test activation",
-        "active": true,
-        "reason": null,
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "HTTP 403",
-        "active": false,
-        "reason": "COMMERCE_AUTHORITY_DENIED",
-        "transport": "simulated HTTP"
-      },
-      {
-        "name": "HTTP refusal persisted offline",
-        "active": false,
-        "reason": "COMMERCE_AUTHORITY_DENIED",
-        "transport": "OFFLINE"
-      },
-      {
-        "name": "Different binding activation",
-        "active": false,
-        "reason": "COMMERCE_SIGNATURE_OR_STATE_REJECTED",
-        "transport": "simulated HTTP"
-      }
-    ]
-  },
-  "home": {
-    "browser": "158.0.8127.108",
-    "scenarios": [
-      {
-        "scenario": "linked",
-        "english": true,
-        "pageErrors": 0,
-        "networkForwarded": 0
-      },
-      {
-        "scenario": "turns",
-        "english": true,
-        "pageErrors": 0,
-        "networkForwarded": 0
-      },
-      {
-        "scenario": "presence",
-        "english": true,
-        "pageErrors": 0,
-        "networkForwarded": 0
-      },
-      {
-        "scenario": "missing",
-        "english": true,
-        "pageErrors": 0,
-        "networkForwarded": 0
-      }
-    ]
-  },
-  "scope": "Automated checks on one Windows host with an isolated profile and application folders. The installed browser probe allowed only local GET requests. Home and licensing scenarios used synthetic fixtures.",
-  "pending": [
-    "Real Windows sign-in after a reboot",
-    "Independent workstation validation",
-    "Production activation and payments",
-    "Live observation completeness and attribution on a customer drive",
-    "Publisher signing"
+  "portableTest": "PASS",
+  "limitations": [
+    "Windows 11 x64 and the reported machine remain unverified.",
+    "Live registration, interactive prompts, reboot and real license activation are outside the isolated test.",
+    "Unsigned evaluation binaries. Removal archives the application and preserves local data."
   ]
 }

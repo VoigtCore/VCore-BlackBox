@@ -3,8 +3,11 @@
   "version": "2.1.0",
   "platform": "Microsoft Windows 10 Pro",
   "hostBuild": "10.0.19045.0",
-  "testedAt": "2026-12-08T18:25:19.9107583Z",
-  "installerSha256": "7CFCC234813F67210651C4C61CCF5282D5E7969ACC828DBBD907BB37F0A02F7F",
+  "testedAt": "2026-12-09T08:41:24.9306383Z",
+  "installerSha256": "7260AE5937A259556BFB52BED68A124D1883CFF7FEBD28F0EF754E86E99DCB8B",
+  "status": "PASSED",
+  "failedChecks": [],
+  "profile": "isolated-standard-user-compatible",
   "checks": {
     "silentWithoutConsent": true,
     "isolatedMetadataChoice": true,
@@ -16,6 +19,7 @@
     "databasePreservedOnUpdate": true,
     "encryptedCatalogBeforeAndAfterUpdate": true,
     "commercePreservedOnUpdate": true,
+    "budgetRollbackRecovered": true,
     "featureChoicePreservedOnUpdate": true,
     "nativeWindowsReceiver": true,
     "iconPng": true,
@@ -44,64 +48,27 @@
     "reinstallWithEncryptedHistory": true,
     "commerceAfterReinstall": true
   },
-  "apiChecks": [
-    {
-      "route": "trace/status",
-      "status": 200
-    },
-    {
-      "route": "tool-identity/status",
-      "status": 200
-    },
-    {
-      "route": "activity-day?day=2026-12-08",
-      "status": 200
-    },
-    {
-      "route": "telegram/cadence",
-      "status": 200
-    },
-    {
-      "route": "license",
-      "status": 200
-    }
-  ],
-  "status": "PASSED",
-  "revision": "R7",
-  "scope": "Isolated Windows 10 x64 evaluation. Setup and removal ran in unattended QA mode. The repair fixture used the legacy 2.1 receipt without dataRoot and a damaged package file.",
-  "baseline": "The R6 logs on December 8 classified the destination as empty, then reported a sharing violation in Directory.Move during the locked phase. The lock owner is unknown. The Windows 10 test held an open directory handle denying delete sharing, confirmed Win32 error 32 on rename, then installed in place with the same handle still open.",
-  "destinationTests": [
-    "PASS new -> fresh",
-    "PASS empty -> empty",
-    "PASS residual -> launcher-residue",
-    "PASS foreign -> destination-unknown",
-    "PASS unrecognized-log -> destination-unknown",
-    "PASS file -> destination-file",
-    "PASS junction -> destination-link",
-    "PASS nested -> destination-link",
-    "PASS broken-package -> destination-unknown",
-    "PASS conflict -> destination-conflict",
-    "PASS no-history -> memory",
-    "PASS zero-db -> memory",
-    "PASS missing-package -> repair",
-    "PASS legacy -> upgrade",
-    "PASS prior-2.1 -> repair",
-    "PASS wrong-data -> destination-conflict",
-    "PASS partial-move -> repair",
-    "PASS partial-wrong-target -> destination-unknown"
-  ],
-  "registrationTest": "Mock Windows registration with real matching and conflicting NTFS directory junctions.",
-  "firstLaunch": {
-    "licenseGet": 200,
-    "language": "en-US",
-    "firstLaunch": "Activate BlackBox Governance",
-    "browser": "158.0.8127.108",
-    "mode": "Clean browser, local read-only GET requests. Activation and external requests blocked."
+  "preflight": "PASS. Retry while a temporary directory lock denied a move, then installation and removal with preserved history.",
+  "stressTest": {
+    "rows": 1000000,
+    "projectionHashErrors": 0,
+    "missingParentOccurrences": 0,
+    "scope": "Synthetic SQLite WAL writer. Dedicated full digest reread. Excludes Windows acquisition, SQLCipher and UI."
   },
-  "portableTest": "PASS",
-  "limitations": [
-    "Windows 11 x64 and the reported machine remain unverified.",
-    "Live registration, interactive prompts, reboot and real license activation are outside the isolated test.",
-    "Unsigned evaluation binaries. Removal archives the application and preserves local data."
-  ]
+  "scope": "Isolated Windows 10 x64 profile. Simulated rollback receipt. No live activation or Telegram delivery. Windows 11 and the original field incident await confirmation.",
+  "coreTests": {
+    "projectionInputKiB": [
+      1,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      1024
+    ],
+    "result": "PASS",
+    "scope": "Synthetic repeated metadata, Unicode, reference integrity, restart and failure isolation. Segment rotation remains laboratory-only."
+  }
 }

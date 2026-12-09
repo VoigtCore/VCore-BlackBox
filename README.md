@@ -1,18 +1,18 @@
 # BlackBox Governance
 
-## BlackBox Governance 2.1.0 · Windows x64 pilot · 8 December 2026 · R7
+## BlackBox Governance 2.1.0 · Windows x64 pilot · 9 December 2026 · R8
 
 [Download the English walkthrough (MP4, 2 min 47 s)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox-Governance-Walkthrough-EN.mp4) to explore a sample investigation before installing the software.
 
 **[Download the complete Windows package (ZIP, 58 MB)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance.zip)**
 
-Choose **Extract All**, open **BlackBox Governance** and read [START-HERE.txt](./test/BlackBox%20Governance/START-HERE.txt). Run **build/Instalar-BlackBox-R7.exe** under the same Windows account you used before. R7 installs directly into a verified empty folder when Windows blocks renaming it. Keep your existing history and license files in place.
+Choose **Extract All**, open **BlackBox Governance** and read [START-HERE.txt](./test/BlackBox%20Governance/START-HERE.txt). Run **build/Instalar-BlackBox-R8.exe** under the same Windows account you used before. R8 adds compact trace records, isolated retries, historical reconstruction and VCore Core Health. Keep your existing history and license files in place.
 
-[Standalone R7 installer (EXE)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance/build/Instalar-BlackBox-R7.exe) · [R7 test report](./test/BlackBox%20Governance/build/Windows-Validation-EN.json) · [Earlier reference PDFs](./test/BlackBox%20Governance/docs/) · [File checksums](./test/BlackBox%20Governance/SHA256SUMS.txt)
+[Standalone R8 installer (EXE)](https://raw.githubusercontent.com/VoigtCore/VCore-BlackBox/main/test/BlackBox%20Governance/build/Instalar-BlackBox-R8.exe) · [R8 test report](./test/BlackBox%20Governance/build/Windows-Validation-EN.json) · [Earlier reference PDFs](./test/BlackBox%20Governance/docs/) · [File checksums](./test/BlackBox%20Governance/SHA256SUMS.txt)
 
-The ZIP includes an optional isolated test tool with Portuguese prompts. Run **Testar-BlackBox-R7.exe** beside the installer and check the generated report. **Remove-BlackBox.exe** archives the application and preserves local history and license files. You can update without removing the previous installation.
+The ZIP includes an optional isolated test tool with Portuguese prompts. Run **Testar-BlackBox-R8.exe** beside the installer and check the generated report. **Remove-BlackBox.exe** archives the application and preserves local history and license files. You can update without removing the previous installation.
 
-The unsigned R7 installer passed 37 checks on Windows 10 Pro 22H2 x64, including a locked empty folder, a live update and reinstallation with encrypted history. Windows 11 and the affected computer still require independent testing. Follow your IT team's approval process. For partner activation, select **I have a license** and enter the key supplied privately by VoigtCore.
+The unsigned R8 installer passed 38 checks on Windows 10 Pro 22H2 x64 in an isolated profile. Back up before upgrading. Recovery starts in batches when the licensed engine runs. Confirm the cursor, pending records and sampled coverage in Core Health. Windows 11 and the affected field computer still require validation. Automatic database segmentation and live Telegram alerts are outside this pilot. Follow your IT approval process. Enter partner keys only in the application.
 
 ### AI activity
 
@@ -25,7 +25,7 @@ BlackBox supports discovery of resumed sessions, child sessions and large record
 | File | SHA-256 |
 | --- | --- |
 | ZIP | `FA30DE8C5C0C365956BF3CB079E593882CDD3591B16FEC49E63542BBD27251E1` |
-| EXE | `7CFCC234813F67210651C4C61CCF5282D5E7969ACC828DBBD907BB37F0A02F7F` |
+| EXE | `7260AE5937A259556BFB52BED68A124D1883CFF7FEBD28F0EF754E86E99DCB8B` |
 
 **Revisão:** 7 de novembro de 2026
 

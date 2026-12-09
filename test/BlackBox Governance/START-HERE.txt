@@ -1,11 +1,13 @@
-VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R7
-Windows x64 evaluation   |   8 December 2026   |   English
-Installer   build/Instalar-BlackBox-R7.exe
-SHA-256     7CFCC234813F67210651C4C61CCF5282D5E7969ACC828DBBD907BB37F0A02F7F
+VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R8
+Windows x64 evaluation   |   9 December 2026   |   English
+Installer   build/Instalar-BlackBox-R8.exe
+SHA-256     7260AE5937A259556BFB52BED68A124D1883CFF7FEBD28F0EF754E86E99DCB8B
 
-Use the same Windows account. R7 installs into a verified empty folder
-even when Windows blocks renaming it. Keep your data and license files.
-You can update directly without uninstalling.
+Use the same Windows account. Check your recovery point before updating.
+R8 rebuilds eligible occurrences in batches. Only a matching automatic
+projection rollback can restore both trace features. Other settings stay
+in place. Check VCore Core Health after launch. Coverage may be partial
+while reconstruction is in progress. This pilot does not replace backups.
 
 The four PDFs cover the earlier baseline. For this build use
 build/Windows-Validation-EN.json and build/build-manifest.json.
@@ -26,19 +28,19 @@ Keep security controls enabled.
 
 Open PowerShell in the extracted build folder and run:
 
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Instalar-BlackBox-R7.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Instalar-BlackBox-R8.exe
 
 Compare all 64 characters with the EXE hash supplied by VoigtCore.
 The ZIP hash is different. Stop if the EXE is missing or the hash differs.
 
 3  Install and open
-For an optional preflight, run Testar-BlackBox-R7.exe in the extracted
+For an optional preflight, run Testar-BlackBox-R8.exe in the extracted
 build folder. Keep the original filenames. The test prompts are in
 Portuguese. Choose OK. The test uses temporary folders and checks setup
 and removal without activating a license. It retains the temporary data.
-Check Resultado-R7-*.txt beside the test tool before continuing.
+Check Resultado-R8-*.txt beside the test tool before continuing.
 
-Double-click Instalar-BlackBox-R7.exe once. Setup checks the local service and opens
+Double-click Instalar-BlackBox-R8.exe once. Setup checks the local service and opens
 your browser. If setup fails, record the last step and error. Keep your data.
 
 The address http://127.0.0.1 followed by a port points to this computer.

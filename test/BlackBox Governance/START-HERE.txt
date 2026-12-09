@@ -1,10 +1,10 @@
-VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R8
+VOIGTCORE   /   BLACKBOX GOVERNANCE 2.1.0   /   R9
 Windows x64 evaluation   |   9 December 2026   |   English
-Installer   build/Instalar-BlackBox-R8.exe
-SHA-256     7260AE5937A259556BFB52BED68A124D1883CFF7FEBD28F0EF754E86E99DCB8B
+Installer   build/Instalar-BlackBox-R9.exe
+SHA-256     8AC90052DC0EAC892EB688DAD984F3EF39C81006FA03F5E5B7010D757DC24ABE
 
 Use the same Windows account. Check your recovery point before updating.
-R8 rebuilds eligible occurrences in batches. Only a matching automatic
+R9 rebuilds eligible occurrences in batches. Only a matching automatic
 projection rollback can restore both trace features. Other settings stay
 in place. Check VCore Core Health after launch. Coverage may be partial
 while reconstruction is in progress. This pilot does not replace backups.
@@ -28,19 +28,19 @@ Keep security controls enabled.
 
 Open PowerShell in the extracted build folder and run:
 
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Instalar-BlackBox-R8.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Instalar-BlackBox-R9.exe
 
 Compare all 64 characters with the EXE hash supplied by VoigtCore.
 The ZIP hash is different. Stop if the EXE is missing or the hash differs.
 
 3  Install and open
-For an optional preflight, run Testar-BlackBox-R8.exe in the extracted
+For an optional preflight, run Testar-BlackBox-R9.exe in the extracted
 build folder. Keep the original filenames. The test prompts are in
 Portuguese. Choose OK. The test uses temporary folders and checks setup
 and removal without activating a license. It retains the temporary data.
-Check Resultado-R8-*.txt beside the test tool before continuing.
+Check Resultado-R9-*.txt beside the test tool before continuing.
 
-Double-click Instalar-BlackBox-R8.exe once. Setup checks the local service and opens
+Double-click Instalar-BlackBox-R9.exe once. Setup checks the local service and opens
 your browser. If setup fails, record the last step and error. Keep your data.
 
 The address http://127.0.0.1 followed by a port points to this computer.

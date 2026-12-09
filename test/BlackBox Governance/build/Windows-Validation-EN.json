@@ -3,8 +3,8 @@
   "version": "2.1.0",
   "platform": "Microsoft Windows 10 Pro",
   "hostBuild": "10.0.19045.0",
-  "testedAt": "2026-12-09T08:41:24.9306383Z",
-  "installerSha256": "7260AE5937A259556BFB52BED68A124D1883CFF7FEBD28F0EF754E86E99DCB8B",
+  "testedAt": "2026-12-09T09:09:02.0760741Z",
+  "installerSha256": "8AC90052DC0EAC892EB688DAD984F3EF39C81006FA03F5E5B7010D757DC24ABE",
   "status": "PASSED",
   "failedChecks": [],
   "profile": "isolated-standard-user-compatible",
@@ -48,12 +48,84 @@
     "reinstallWithEncryptedHistory": true,
     "commerceAfterReinstall": true
   },
-  "preflight": "PASS. Retry while a temporary directory lock denied a move, then installation and removal with preserved history.",
-  "stressTest": {
-    "rows": 1000000,
-    "projectionHashErrors": 0,
-    "missingParentOccurrences": 0,
-    "scope": "Synthetic SQLite WAL writer. Dedicated full digest reread. Excludes Windows acquisition, SQLCipher and UI."
+  "engineering": {
+    "scope": "Selected R9 tests on Windows 10. Suites overlap. Physical Windows 11 reboot and large-volume deployment remain pending.",
+    "suites": [
+      {
+        "file": "governance.tap",
+        "tests": 38,
+        "pass": 38,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "health-final.tap",
+        "tests": 62,
+        "pass": 62,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "trajectory-regression.tap",
+        "tests": 89,
+        "pass": 89,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "legacy-regression.tap",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "rotation-final.tap",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "rotation-related.tap",
+        "tests": 65,
+        "pass": 65,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "rotation-boot.tap",
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "rotation-backup-regression.tap",
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "skipped": 0
+      },
+      {
+        "file": "telegram-revocation.tap",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "skipped": 0
+      }
+    ],
+    "nativeActions": 16,
+    "verifiedNativeSourceAndTrajectoryLinks": 16,
+    "eligibleNativeOccurrences": 10,
+    "dashboardFixtureRows": 532,
+    "legacyActions": 53133,
+    "legacyAuditWrites": 0,
+    "segmentsTested": 3,
+    "adaptersTested": 27,
+    "externalTelegramDelivery": "NOT TESTED",
+    "windows11PhysicalReboot": "NOT TESTED",
+    "productionRotation": "DISABLED_PENDING_SCALE_VALIDATION"
   },
   "scope": "Isolated Windows 10 x64 profile. Simulated rollback receipt. No live activation or Telegram delivery. Windows 11 and the original field incident await confirmation.",
   "coreTests": {
